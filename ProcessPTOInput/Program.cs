@@ -56,6 +56,7 @@ namespace ProcessPTOInput
             Console.WriteLine("3. Process Framework Operations");
             Console.WriteLine("4. Process Framework Operations & Stacks");
             Console.WriteLine("5. Process All");
+            Console.WriteLine("Q. Quit");
             var i = Console.ReadLine();
 
             switch (i)
@@ -77,6 +78,10 @@ namespace ProcessPTOInput
                     ProcessIISLogs();
                     ProcessStacks();
                     ProcessFrameworkOperations();
+                    break;
+                case "Q":
+                    break;
+                case "q":
                     break;
                 default:
                     Console.WriteLine("Invalid choice. Please select a valid option.");
